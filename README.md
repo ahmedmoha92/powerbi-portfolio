@@ -20,7 +20,7 @@ Interactive Power BI reports covering gaming analytics, industry surveys, academ
 | 01 | [Video Games Sales](reports/01-video-games-sales/) | 2 | `.pbix` included |
 | 02 | [Data Professional Survey Breakdown](reports/02-data-professional-survey/) | 1 | `.pbix` included |
 | 03 | [Student Performance Analysis](reports/03-student-performance/) | 1 | `.pbix` included |
-| 04 | [Manufacturer Analysis](reports/04-manufacturer-analysis/) | — | .pbix` included |
+| 04 | [Manufacturer Analysis](reports/04-manufacturer-analysis/) | — | Too large — view online |
 
 ---
 
